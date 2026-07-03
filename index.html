@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A modern developer portfolio template for showcasing projects, skills, experience, and contact information."
+    />
+    <title>Dax Patel | Portfolio</title>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Dax Patel home">
+        <span class="brand-mark">DP</span>
+        <span>Dax Patel</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+        <span data-theme-label>Dark</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio template</p>
+          <h1>Building thoughtful digital products with clean code and sharp design.</h1>
+          <p class="hero-text">
+            I am a developer focused on full-stack apps, AI-powered workflows, and polished
+            user experiences that make complex ideas feel simple.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button ghost" href="mailto:hello@example.com">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portfolio profile visual">
+          <canvas id="hero-canvas" width="720" height="720"></canvas>
+          <div class="profile-panel">
+            <div>
+              <p class="panel-kicker">Available for</p>
+              <h2>Frontend, Backend, AI Apps</h2>
+            </div>
+            <div class="status-row">
+              <span class="status-dot"></span>
+              <span>Open to projects</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="Portfolio highlights">
+        <article>
+          <strong>12+</strong>
+          <span>Projects shipped</span>
+        </article>
+        <article>
+          <strong>5</strong>
+          <span>Core stacks</span>
+        </article>
+        <article>
+          <strong>3</strong>
+          <span>AI workflows</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>Responsive layouts</span>
+        </article>
+      </section>
+
+      <section class="projects-page" id="projects" aria-label="Project slideshow">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected builds in a motion-first project page.</h2>
+        </div>
+        <div class="project-slideshow" data-projects></div>
+      </section>
+
+      <section class="section split-section" id="skills">
+        <div class="section-heading sticky-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Modern web foundations with product-minded execution.</h2>
+          <p>
+            Replace these groups with your strongest tools and services to turn this template
+            into your live personal portfolio.
+          </p>
+        </div>
+        <div class="skill-stack" data-skills></div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>A practical process from concept to launch.</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Discovery</h3>
+              <p>Clarify goals, users, constraints, success metrics, and the smallest useful version.</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Design and build</h3>
+              <p>Turn requirements into fast interfaces, robust APIs, and reusable system patterns.</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Ship and improve</h3>
+              <p>Test responsive behavior, measure performance, and iterate from user feedback.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Have an idea worth building?</h2>
+          <p>
+            Use this section for your email, socials, resume link, and location. The layout is
+            ready for recruiters, clients, and collaborators.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+          <a class="button ghost" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built with Vite</span>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

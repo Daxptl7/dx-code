@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Experience timeline and case studies shown with image-to-content animations." />
+    <title>Experience | Dax Patel</title>
+    
+    <!-- Shared layout styling -->
+    <link rel="stylesheet" href="/css/common.css" />
+    <link rel="stylesheet" href="/css/menu.css" />
+    
+    <!-- Experience page specific styling -->
+    <link rel="stylesheet" href="/css/experience.css" />
+    
+    <script>
+      document.documentElement.className = 'js';
+    </script>
+  </head>
+  <body class="loading">
+    <!-- Premium GSAP Full-Screen Overlay Navigation -->
+    <nav class="nav">
+      <div class="nav_top-wrapper">
+        <div class="nav_top">
+          <a href="/" class="nav_link" data-nav="top-link">DAX PATEL</a>
+          <a href="#" class="nav_menu w-inline-block" data-nav="menu-button">
+            <div class="nav_menu_line top" data-nav="menu-line"></div>
+            <div class="nav_menu_line bottom" data-nav="menu-line"></div>
+            <div class="nav_menu-text">Menu</div>
+          </a>
+          <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <a href="/contact" class="nav_link" data-nav="top-link">CONTACT</a>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+              <span data-theme-label>Dark</span>
+            </button>
+          </div>
+        </div>
+        <div class="nav_top-line"></div>
+      </div>
+
+      <div class="nav_bottom-wrapper is-hidden" data-nav="bottom-wrapper">
+        <!-- 01: HOME -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/writer-2.jpg" loading="lazy" alt="Home preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="01" href="/" class="nav_link is-large" data-nav="bottom-link">HOME</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/writer-1.jpg" loading="lazy" alt="Home preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 02: PROJECTS -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/cop-2.jpg" loading="lazy" alt="Projects preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="02" href="/projects" class="nav_link is-large" data-nav="bottom-link">PROJECTS</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/cop-1.jpg" loading="lazy" alt="Projects preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 03: EXPERIENCE -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/dance-1.jpg" loading="lazy" alt="Experience preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="03" href="/experience" class="nav_link is-large" data-nav="bottom-link">EXPERIENCE</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/dance-1.jpg" loading="lazy" alt="Experience preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 04: CONTACT -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/suits-1.jpg" loading="lazy" alt="Contact preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="04" href="/contact" class="nav_link is-large" data-nav="bottom-link">CONTACT</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/suits-1.jpg" loading="lazy" alt="Contact preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="experience-main" style="padding-top: 5rem;">
+      <div class="frame" data-hero="text">
+        <div class="frame__title"> 
+          <h1 class="frame__title-main">Case Studies & Timeline</h1> 
+        </div>
+      </div>
+
+      <section class="preview-wrap" data-hero="text">
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/1.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Andesite</span></span>
+              <span class="oh"><span class="oh__inner">aphanitic</span></span>
+            </h2>
+            <p class="preview__desc">A volcanic rock of intermediate composition, between silica-poor basalt and silica-rich rhyolite.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/2.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Batholith</span></span>
+              <span class="oh"><span class="oh__inner">plutonic</span></span>
+            </h2>
+            <p class="preview__desc">A large mass of intrusive igneous rock made mostly of felsic or intermediate rock types.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/3.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Pumicite</span></span>
+              <span class="oh"><span class="oh__inner">vesicular</span></span>
+            </h2>
+            <p class="preview__desc">a volcanic rock that consists of highly vesicular rough-textured volcanic glass.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/4.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Latite</span></span>
+              <span class="oh"><span class="oh__inner">aphyric</span></span>
+            </h2>
+            <p class="preview__desc">An igneous, volcanic rock, with aphanitic-aphyric to aphyric-porphyritic texture.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/5.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Rhomb</span></span>
+              <span class="oh"><span class="oh__inner">porphyry</span></span>
+            </h2>
+            <p class="preview__desc">A volcanic rock with gray-white large porphyritic rhombus-shaped phenocrysts of feldspar.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/6.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Bytownite</span></span>
+              <span class="oh"><span class="oh__inner">triclinic</span></span>
+            </h2>
+            <p class="preview__desc">a calcium rich member of the plagioclase solid solution series of feldspar minerals.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/7.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Oligoclase</span></span>
+              <span class="oh"><span class="oh__inner">plagioclase</span></span>
+            </h2>
+            <p class="preview__desc">A rock-forming mineral belonging to the plagioclase feldspars.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/8.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Mordenite</span></span>
+              <span class="oh"><span class="oh__inner">fibrous</span></span>
+            </h2>
+            <p class="preview__desc">An abundant zeolite mineral that is used commercially.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview__img-wrap"><div class="preview__img"><div class="preview__img-inner" style="background-image:url(/img/exp/9.jpg)"></div></div></div>
+          <div class="preview__title">
+            <h2 class="preview__title-main">
+              <span class="oh"><span class="oh__inner">Stishovite</span></span>
+              <span class="oh"><span class="oh__inner">tetragonal</span></span>
+            </h2>
+            <p class="preview__desc">An extremely hard, dense tetragonal form of silicon dioxide.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-wrap">
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Andesite</span></span>
+              <span class="oh"><span class="oh__inner">aphanitic</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Discovery & Research</span></div>
+            <div class="content__text">
+              Andesite (/ˈændəzaɪt/) is a volcanic rock of intermediate composition. In a general sense, it is the intermediate type between silica-poor basalt and silica-rich rhyolite. 
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/1_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/1_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/1_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/1_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Batholith</span></span>
+              <span class="oh"><span class="oh__inner">plutonic</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Requirement Gathering</span></div>
+            <div class="content__text">
+              A batholith (from Ancient Greek bathos 'depth', and lithos 'rock') is a large mass of intrusive igneous rock (also called plutonic rock), larger than 100 km2 (40 sq mi) in area, that forms from cooled magma deep in Earth's crust.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/2_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/2_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/2_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/2_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Pumicite</span></span>
+              <span class="oh"><span class="oh__inner">vesicular</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">UI/UX Prototyping</span></div>
+            <div class="content__text">
+              Pumice ( /ˈpʌmɪs/), called pumicite in its powdered or dust form, is a volcanic rock that consists of highly vesicular rough-textured volcanic glass, which may or may not contain crystals. It is typically light-colored. 
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/3_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/3_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/3_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/3_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Latite</span></span>
+              <span class="oh"><span class="oh__inner">aphyric</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">API Integrations</span></div>
+            <div class="content__text">
+              Latite is an igneous, volcanic rock, with aphanitic-aphyric to aphyric-porphyritic texture. Its mineral assemblage is usually alkali feldspar and plagioclase in approximately equal amounts.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/4_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/4_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/4_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/4_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Rhomb</span></span>
+              <span class="oh"><span class="oh__inner">porphyry</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Frontend Architecture</span></div>
+            <div class="content__text">
+              Rhomb porphyry is a volcanic rock with gray-white large porphyritic rhombus-shaped phenocrysts of feldspar (commonly anorthoclase) embedded in a very fine-grained red-brown matrix.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/5_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/5_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/5_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/5_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Bytownite</span></span>
+              <span class="oh"><span class="oh__inner">triclinic</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Backend Architecture</span></div>
+            <div class="content__text">
+              Bytownite is a calcium rich member of the plagioclase solid solution series of feldspar minerals with composition between anorthite and labradorite. Like others of the series, bytownite forms grey to white triclinic crystals.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/6_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/6_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/6_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/6_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Oligoclase</span></span>
+              <span class="oh"><span class="oh__inner">plagioclase</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Product QA Testing</span></div>
+            <div class="content__text">
+              Oligoclase is a rock-forming mineral belonging to the plagioclase feldspars. In chemical composition and in its crystallographic and physical characters it is intermediate between albite and anorthite.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/7_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/7_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/7_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/7_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Mordenite</span></span>
+              <span class="oh"><span class="oh__inner">fibrous</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Performance Optimization</span></div>
+            <div class="content__text">
+              Mordenite is a zeolite mineral that is one of the six most abundant zeolites and is used commercially. It was first described in 1864 by Henry How.
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/8_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/8_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/8_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/8_4.jpg)"></div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content__group">
+            <div class="content__title">
+              <span class="oh"><span class="oh__inner">Stishovite</span></span>
+              <span class="oh"><span class="oh__inner">tetragonal</span></span>
+            </div>
+            <div class="content__meta oh"><span class="oh__inner">Production Release</span></div>
+            <div class="content__text">
+              Stishovite is an extremely hard, dense tetragonal form (polymorph) of silicon dioxide. Large natural crystals of stishovite are extremely rare and are usually found as clasts of 1 to 2 mm in length. 
+            </div>
+          </div>
+          <div class="content__thumbs">
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/9_1.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/9_2.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/9_3.jpg)"></div>
+            <div class="content__thumbs-item" style="background-image:url(/img/exp/9_4.jpg)"></div>
+          </div>
+        </div>
+        <button class="unbutton action action--back">
+          <svg width="25px" height="25px" viewBox="0 0 25 25"><path d="M24 12.001H2.914l5.294-5.295-.707-.707L1 12.501l6.5 6.5.707-.707-5.293-5.293H24v-1z"/></svg>
+          <span>Go back</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Vendor Libraries (CDNs) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Flip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="/js/imagesloaded.pkgd.min.js"></script>
+
+    <!-- Page Transition Modules -->
+    <script src="/js/common.js"></script>
+    <script type="module" src="/js/experience/index.js"></script>
+  </body>
+</html>

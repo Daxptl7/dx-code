@@ -1,0 +1,27 @@
+.pieces {
+	width: 128.3vh; /* 70vh * 1.833 ratio */
+	height: 70vh;
+	max-width: 90vw;
+	max-height: calc(90vw / 1.833);
+	margin: auto;
+	flex: none;
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	background-position: 0 0;
+}
+
+.piece {
+	pointer-events: none;
+	background-repeat: no-repeat;
+}
+
+/* Media query for mobile aspect ratios */
+@media screen and (max-width: 48em) {
+	.pieces {
+		width: 90vw;
+		height: calc(90vw / 1.833);
+	}
+}

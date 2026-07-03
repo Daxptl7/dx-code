@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Dax Patel — Let's build something together." />
+    <title>Contact | Dax Patel</title>
+    <link rel="stylesheet" href="/css/common.css" />
+    <link rel="stylesheet" href="/css/menu.css" />
+    <link rel="stylesheet" href="/css/contact.css" />
+  </head>
+  <body>
+    <!-- Premium GSAP Full-Screen Overlay Navigation -->
+    <nav class="nav">
+      <div class="nav_top-wrapper">
+        <div class="nav_top">
+          <a href="/" class="nav_link" data-nav="top-link">DAX PATEL</a>
+          <a href="#" class="nav_menu w-inline-block" data-nav="menu-button">
+            <div class="nav_menu_line top" data-nav="menu-line"></div>
+            <div class="nav_menu_line bottom" data-nav="menu-line"></div>
+            <div class="nav_menu-text">Menu</div>
+          </a>
+          <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <a href="/contact" class="nav_link" data-nav="top-link">CONTACT</a>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+              <span data-theme-label>Dark</span>
+            </button>
+          </div>
+        </div>
+        <div class="nav_top-line"></div>
+      </div>
+
+      <div class="nav_bottom-wrapper is-hidden" data-nav="bottom-wrapper">
+        <!-- 01: HOME -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/writer-2.jpg" loading="lazy" alt="Home preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="01" href="/" class="nav_link is-large" data-nav="bottom-link">HOME</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/writer-1.jpg" loading="lazy" alt="Home preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 02: PROJECTS -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/cop-2.jpg" loading="lazy" alt="Projects preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="02" href="/projects" class="nav_link is-large" data-nav="bottom-link">PROJECTS</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/cop-1.jpg" loading="lazy" alt="Projects preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 03: EXPERIENCE -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/dance-1.jpg" loading="lazy" alt="Experience preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="03" href="/experience" class="nav_link is-large" data-nav="bottom-link">EXPERIENCE</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/dance-1.jpg" loading="lazy" alt="Experience preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+        <div class="nav_bottom_line" data-nav="bottom-line"></div>
+
+        <!-- 04: CONTACT -->
+        <div class="nav_bottom_link-wrapper">
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/suits-1.jpg" loading="lazy" alt="Contact preview 1" class="nav_bottom_link-img">
+          </div>
+          <div class="nav_link-wrapper">
+            <a nav-number="04" href="/contact" class="nav_link is-large" data-nav="bottom-link">CONTACT</a>
+          </div>
+          <div class="nav_bottom_link-img-wrapper" data-nav="link-img">
+            <img src="https://moussamamadou.github.io/menu-gsap/images/suits-1.jpg" loading="lazy" alt="Contact preview 2" class="nav_bottom_link-img">
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="section" style="padding-top: 8rem;">
+      <section class="contact-card reveal" data-hero="text">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Have an idea worth building?</h2>
+          <p class="contact-desc">
+            Feel free to reach out for collaborations, project inquiries, or just to say hello. 
+            I'm always open to discussing new opportunities and workflows.
+          </p>
+        </div>
+        <div class="contact-methods">
+          <a class="button primary email-btn" href="mailto:hello@example.com">hello@example.com</a>
+          <div class="social-links">
+            <a class="button ghost" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built with Express & Vite</span>
+      <a href="/contact">Back to top</a>
+    </footer>
+
+    <!-- Vendor Libraries -->
+    <script src="/js/gsap.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+
+    <!-- Project Logic -->
+    <script src="/js/common.js"></script>
+    <script src="/js/contact.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "dxcode",
+  "version": "1.0.0",
+  "description": "Modern portfolio website template built with Vite.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "vite": "^8.1.3"
+  }
+}
